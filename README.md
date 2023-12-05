@@ -13,3 +13,21 @@ Then, run `pnpm dev` to start the development server and visit [localhost:3000](
 ## License
 
 This project is licensed under the MIT License.
+
+## Acknowledgements
+
+### ZZMethod.com team
+
+- [crystalcuber](https://www.youtube.com/@crystalcuber)
+- [yoruba](https://www.youtube.com/@yoruba7807)
+- [S1neWav\_](https://www.youtube.com/@S1neWav_)
+
+### Feedback
+
+- [Gen The Snail](https://www.youtube.com/@GenTheSnail)
+- [Fahmi Aulia Rachman](https://www.youtube.com/@UNOFahmiAR)
+
+### Technologies
+
+- [`cubing.js`](https://github.com/cubing/cubing.js) for cube visuals
+- [`nextra`](https://github.com/shuding/nextra): documentation site framework
